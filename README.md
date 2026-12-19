@@ -209,3 +209,18 @@ Melhorias planejadas para próximas versões:
 Desenvolvido com foco em **maturidade fullstack**, **qualidade de produto** e **boas práticas de engenharia**.
 
 </div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
+
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
+
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
+
+<sub>Feito em Brasília, DF</sub>
+
+</div>
